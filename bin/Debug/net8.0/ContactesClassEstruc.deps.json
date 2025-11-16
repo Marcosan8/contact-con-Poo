@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ContactesClassEstruc/1.0.0": {
+        "runtime": {
+          "ContactesClassEstruc.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ContactesClassEstruc/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

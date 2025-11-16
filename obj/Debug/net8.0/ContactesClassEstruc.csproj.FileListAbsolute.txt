@@ -1,0 +1,14 @@
+C:\Users\Admind\Downloads\PROGRAMACION II\ContactesClassEstruc\ContactesClassEstruc\bin\Debug\net8.0\ContactesClassEstruc.exe
+C:\Users\Admind\Downloads\PROGRAMACION II\ContactesClassEstruc\ContactesClassEstruc\bin\Debug\net8.0\ContactesClassEstruc.deps.json
+C:\Users\Admind\Downloads\PROGRAMACION II\ContactesClassEstruc\ContactesClassEstruc\bin\Debug\net8.0\ContactesClassEstruc.runtimeconfig.json
+C:\Users\Admind\Downloads\PROGRAMACION II\ContactesClassEstruc\ContactesClassEstruc\bin\Debug\net8.0\ContactesClassEstruc.dll
+C:\Users\Admind\Downloads\PROGRAMACION II\ContactesClassEstruc\ContactesClassEstruc\bin\Debug\net8.0\ContactesClassEstruc.pdb
+C:\Users\Admind\Downloads\PROGRAMACION II\ContactesClassEstruc\ContactesClassEstruc\obj\Debug\net8.0\ContactesClassEstruc.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admind\Downloads\PROGRAMACION II\ContactesClassEstruc\ContactesClassEstruc\obj\Debug\net8.0\ContactesClassEstruc.AssemblyInfoInputs.cache
+C:\Users\Admind\Downloads\PROGRAMACION II\ContactesClassEstruc\ContactesClassEstruc\obj\Debug\net8.0\ContactesClassEstruc.AssemblyInfo.cs
+C:\Users\Admind\Downloads\PROGRAMACION II\ContactesClassEstruc\ContactesClassEstruc\obj\Debug\net8.0\ContactesClassEstruc.csproj.CoreCompileInputs.cache
+C:\Users\Admind\Downloads\PROGRAMACION II\ContactesClassEstruc\ContactesClassEstruc\obj\Debug\net8.0\ContactesClassEstruc.dll
+C:\Users\Admind\Downloads\PROGRAMACION II\ContactesClassEstruc\ContactesClassEstruc\obj\Debug\net8.0\refint\ContactesClassEstruc.dll
+C:\Users\Admind\Downloads\PROGRAMACION II\ContactesClassEstruc\ContactesClassEstruc\obj\Debug\net8.0\ContactesClassEstruc.pdb
+C:\Users\Admind\Downloads\PROGRAMACION II\ContactesClassEstruc\ContactesClassEstruc\obj\Debug\net8.0\ContactesClassEstruc.genruntimeconfig.cache
+C:\Users\Admind\Downloads\PROGRAMACION II\ContactesClassEstruc\ContactesClassEstruc\obj\Debug\net8.0\ref\ContactesClassEstruc.dll
